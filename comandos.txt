@@ -1,0 +1,9 @@
+source .venv/bin/activate
+mpremote cp aquivo.py :aquivo.py
+mpremote cp main_adaptado.py :main.py
+mpremote ls
+mpremote connect /dev/ttyACM0 repl
+mpremote connect auto
+C^D ou C^c + import main
+
+
