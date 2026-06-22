@@ -1,7 +1,7 @@
 # Prática: Controle de Acesso RFID com Deep Learning embarcado
 
-**Disciplina:** Arquitetura de Microcontroladores e Embarcados  
-**Aluno:** André Alves    
+**Disciplina:** Aprendizado de Máquina Embarcado  
+**Aluno:** André Alves   
 **Placa utilizada:** Raspberry Pi Pico W (RP2040)
 
 ---
